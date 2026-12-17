@@ -1,28 +1,29 @@
-![Gabriela Alves • Desenvolvimento de software, back-end e full stack](assets/capa.svg)
+![Gabriela Alves · Desenvolvimento de software](assets/horizonte.svg)
 
-Estudo **Análise e Desenvolvimento de Sistemas** e **Engenharia de Software**. Meu foco é o desenvolvimento back-end e estou ampliando minha formação em full stack.
+Estudo **Análise e Desenvolvimento de Sistemas** e **Engenharia de Software**. Meu foco é back-end e estou expandindo meus estudos para o desenvolvimento full stack.
 
-Gosto de começar com uma pergunta concreta. Se alguém tenta adicionar 99 teclados a um carrinho com apenas cinco em estoque, o que acontece com os outros produtos? No **Shop CLI**, a operação é recusada e o carrinho permanece intacto. Esse é um dos comportamentos que verifico com testes automatizados.
+## Projetos
 
-## Projetos em destaque
+**[Shop CLI](https://github.com/gabrielaalvesx/Carrinho-de-Compras-da-Shopee)** · Node.js  
+Carrinho de compras no terminal com controle de estoque, recibo e 11 testes automatizados. [Ver demonstração](https://github.com/gabrielaalvesx/Carrinho-de-Compras-da-Shopee#readme)
 
-<p align="center">
-  <a href="https://github.com/gabrielaalvesx/Carrinho-de-Compras-da-Shopee"><img width="49%" src="assets/shop.svg" alt="Shop CLI"/></a>
-  <a href="https://github.com/gabrielaalvesx/Simulador-de-Corridas-do-Mario-Kart"><img width="49%" src="assets/kart.svg" alt="Kart na Serra"/></a>
-</p>
+**[Kart na Serra](https://github.com/gabrielaalvesx/Simulador-de-Corridas-do-Mario-Kart)** · JavaScript  
+Simulador de corridas que salva o ranking e a experiência dos jogadores entre as partidas.
 
-<p align="center">
-  <a href="https://github.com/gabrielaalvesx/Algoritmo-de-Recomendacao-de-Musicas-com-Base-em-Grafos"><img width="49%" src="assets/musica.svg" alt="Recomendação musical"/></a>
-  <a href="https://github.com/gabrielaalvesx/Sistema-de-Agendamento-de-Tarefas-com-Entity-Framework"><img width="49%" src="assets/agenda.svg" alt="Agenda de tarefas"/></a>
-</p>
+**[Recomendação musical](https://github.com/gabrielaalvesx/Algoritmo-de-Recomendacao-de-Musicas-com-Base-em-Grafos)** · Cypher  
+Usei grafos para encontrar ouvintes com gostos em comum e sugerir músicas a partir do histórico de reprodução.
 
-<p align="center">
-  <a href="https://github.com/gabrielaalvesx/API-Bancaria-Assincrona-com-FastAPI"><img width="49%" src="assets/banco.svg" alt="API bancária"/></a>
-  <a href="https://github.com/gabrielaalvesx/Design-Patterns-com-Java-Dos-Classicos-GoF-ao-Spring-Framework"><img width="49%" src="assets/pagamentos.svg" alt="Payment API"/></a>
-</p>
+## APIs
 
-[Ver a demonstração do Shop CLI](https://github.com/gabrielaalvesx/Carrinho-de-Compras-da-Shopee#readme) · [Explorar meus repositórios](https://github.com/gabrielaalvesx?tab=repositories)
+[Agenda de tarefas](https://github.com/gabrielaalvesx/Sistema-de-Agendamento-de-Tarefas-com-Entity-Framework) · C# e .NET  
+[API bancária assíncrona](https://github.com/gabrielaalvesx/API-Bancaria-Assincrona-com-FastAPI) · Python e FastAPI  
+[Payment API](https://github.com/gabrielaalvesx/Design-Patterns-com-Java-Dos-Classicos-GoF-ao-Spring-Framework) · Java e Spring
 
-## Atividade no GitHub
+[Ver todos os repositórios →](https://github.com/gabrielaalvesx?tab=repositories)
 
-![Distribuição das linguagens e calendário de contribuições em 3D](assets/atividade.svg)
+<details>
+<summary>Atividade no GitHub</summary>
+
+![Linguagens e contribuições](assets/atividade.svg)
+
+</details>
