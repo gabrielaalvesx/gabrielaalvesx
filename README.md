@@ -48,7 +48,7 @@ Aqui compartilho projetos acadêmicos e práticos que fazem parte da minha jorna
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gabrielaalvesx&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade no GitHub" />
+<img src="https://gitshine.com/graph?username=gabrielaalvesx&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade no GitHub" />
 
 </div>
 
