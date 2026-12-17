@@ -26,12 +26,3 @@ Gosto de começar com uma pergunta concreta. Se alguém tenta adicionar 99 tecla
 ## Atividade no GitHub
 
 ![Distribuição das linguagens e calendário de contribuições em 3D](assets/atividade.svg)
-
-Cada bloco representa um dia das últimas 12 semanas. A altura acompanha o nível de atividade registrado pelo GitHub. As barras mostram quantos repositórios usam cada uma das cinco linguagens principais mais frequentes.
-
-<details>
-<summary>Como este perfil funciona</summary>
-
-Um [script em Python](scripts/perfil.py) desenha a capa animada, os cards e o calendário em SVG. O [GitHub Actions](.github/workflows/perfil.yml) consulta as APIs REST e GraphQL diariamente e salva os gráficos quando os dados mudam. Os arquivos ficam no próprio repositório.
-
-</details>
