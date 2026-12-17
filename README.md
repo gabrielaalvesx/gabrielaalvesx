@@ -1,29 +1,25 @@
-![Gabriela Alves · Desenvolvimento de software](assets/horizonte.svg)
+![Gabriela Alves • Desenvolvimento de software, back-end e full stack](assets/capa.svg)
 
-Estudo **Análise e Desenvolvimento de Sistemas** e **Engenharia de Software**. Meu foco é back-end e estou expandindo meus estudos para o desenvolvimento full stack.
+Estudo Análise e Desenvolvimento de Sistemas e Engenharia de Software.  
+Desenvolvo APIs e aplicações de terminal com Node.js, C#, Python e Java.
 
-## Projetos
+## Projetos em destaque
 
-**[Shop CLI](https://github.com/gabrielaalvesx/Carrinho-de-Compras-da-Shopee)** · Node.js  
-Carrinho de compras no terminal com controle de estoque, recibo e 11 testes automatizados. [Ver demonstração](https://github.com/gabrielaalvesx/Carrinho-de-Compras-da-Shopee#readme)
+<p align="center">
+  <a href="https://github.com/gabrielaalvesx/Carrinho-de-Compras-da-Shopee"><img width="49%" src="assets/shop.svg" alt="Shop CLI"/></a>
+  <a href="https://github.com/gabrielaalvesx/Simulador-de-Corridas-do-Mario-Kart"><img width="49%" src="assets/kart.svg" alt="Kart na Serra"/></a>
+</p>
 
-**[Kart na Serra](https://github.com/gabrielaalvesx/Simulador-de-Corridas-do-Mario-Kart)** · JavaScript  
-Simulador de corridas que salva o ranking e a experiência dos jogadores entre as partidas.
+<p align="center">
+  <a href="https://github.com/gabrielaalvesx/Algoritmo-de-Recomendacao-de-Musicas-com-Base-em-Grafos"><img width="49%" src="assets/musica.svg" alt="Recomendação musical"/></a>
+  <a href="https://github.com/gabrielaalvesx/Sistema-de-Agendamento-de-Tarefas-com-Entity-Framework"><img width="49%" src="assets/agenda.svg" alt="Agenda de tarefas"/></a>
+</p>
 
-**[Recomendação musical](https://github.com/gabrielaalvesx/Algoritmo-de-Recomendacao-de-Musicas-com-Base-em-Grafos)** · Cypher  
-Usei grafos para encontrar ouvintes com gostos em comum e sugerir músicas a partir do histórico de reprodução.
+<p align="center">
+  <a href="https://github.com/gabrielaalvesx/API-Bancaria-Assincrona-com-FastAPI"><img width="49%" src="assets/banco.svg" alt="API bancária"/></a>
+  <a href="https://github.com/gabrielaalvesx/Design-Patterns-com-Java-Dos-Classicos-GoF-ao-Spring-Framework"><img width="49%" src="assets/pagamentos.svg" alt="Payment API"/></a>
+</p>
 
-## APIs
-
-[Agenda de tarefas](https://github.com/gabrielaalvesx/Sistema-de-Agendamento-de-Tarefas-com-Entity-Framework) · C# e .NET  
-[API bancária assíncrona](https://github.com/gabrielaalvesx/API-Bancaria-Assincrona-com-FastAPI) · Python e FastAPI  
-[Payment API](https://github.com/gabrielaalvesx/Design-Patterns-com-Java-Dos-Classicos-GoF-ao-Spring-Framework) · Java e Spring
-
-[Ver todos os repositórios →](https://github.com/gabrielaalvesx?tab=repositories)
-
-<details>
-<summary>Atividade no GitHub</summary>
+[Todos os repositórios →](https://github.com/gabrielaalvesx?tab=repositories)
 
 ![Linguagens e contribuições](assets/atividade.svg)
-
-</details>
